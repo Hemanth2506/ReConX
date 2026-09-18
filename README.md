@@ -1,11 +1,48 @@
+# ReConX — SaaS Web Application UI
 
-  # SaaS Web Application UI Design
+A React-based SaaS interface prototype exploring modern product dashboards, reusable UI patterns, navigation, forms, data presentation, and responsive application workflows.
 
-  This is a code bundle for SaaS Web Application UI Design. The original project is available at https://www.figma.com/design/nrjmOv5iL01wwRWKQ6bs3j/SaaS-Web-Application-UI-Design.
+## What it demonstrates
 
-  ## Running the code
+- SaaS product interface design
+- Dashboard and application navigation patterns
+- Reusable React UI components
+- Data-oriented screens and interaction states
+- Responsive layout and modern visual hierarchy
+- Component-driven frontend development
 
-  Run `npm i` to install the dependencies.
+## Tech stack
 
-  Run `npm run dev` to start the development server.
-  
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Material UI
+- Radix UI
+- Lucide React
+- Recharts
+- Motion
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+For a production build:
+
+```bash
+npm run build
+```
+
+## Engineering focus
+
+**Design system → reusable components → application flows → responsive product UI**
+
+ReConX is primarily a frontend/product-interface exploration and is best evaluated as a UI engineering prototype rather than a complete production SaaS backend.
+
+## Author
+
+**Hemanth Sanjay**  
+AI & Data Science | AI/ML | Software Engineering
